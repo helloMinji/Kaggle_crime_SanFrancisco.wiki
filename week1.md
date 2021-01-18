@@ -1,4 +1,3 @@
-# DS School - week1
 1주차의 목표 : 탐험적 데이터 분석(Exploratory Data Analysis)을 통해서 데이터를 완벽히 이해한다!     
 → 그 중 Dates, X, Y에 대해 EDA 진행하는 방식을 설명해주고, DayOfWeek와 PdDistrict를 과제로 제시했다.
 </br>
